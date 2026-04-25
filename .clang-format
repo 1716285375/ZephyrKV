@@ -1,0 +1,40 @@
+---
+# ZephyrKV — matches the hand-rolled style already in the tree.
+# Run `clang-format -i <file>` to auto-format, or hook it into your editor.
+
+BasedOnStyle: LLVM
+Language: Cpp
+Standard: c++20
+
+# Indentation
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ContinuationIndentWidth: 4
+AccessModifierOffset: -4
+IndentCaseLabels: true
+NamespaceIndentation: None
+
+# Column width — leave a little slack so we don't churn existing code
+# that occasionally reaches ~85 chars in comments.
+ColumnLimit: 90
+
+# Braces & spacing
+BreakBeforeBraces: Attach
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+SpaceBeforeParens: ControlStatements
+SpacesInParentheses: false
+SpacesInAngles: false
+DerivePointerAlignment: false
+PointerAlignment: Left
+
+# Includes — keep explicit groups; alphabetise within each group.
+SortIncludes: CaseSensitive
+IncludeBlocks: Preserve
+
+# Misc
+ReflowComments: true
+FixNamespaceComments: true
+InsertNewlineAtEOF: true
